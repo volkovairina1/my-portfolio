@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Примеры работ Ирины Волковой — веб-дизайн и вёрстка</title>
+    <meta name="description" content="Посмотрите два моих учебных проекта: страницу с таблицей сезонов и галереей персонажей и форму регистрации «Космическая анкета». Для каждой работы есть изображение.">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <nav class="site-nav" aria-label="Меню сайта">
+            <a href="index.html">Обо мне</a>
+            <a href="skills.html">Навыки</a>
+            <a href="portfolio.html" aria-current="page">Примеры работ</a>
+            <a href="contacts.html">Контакты</a>
+        </nav>
+
+        <section class="portfolio">
+            <h1>ПРИМЕРЫ РАБОТ</h1>
+
+            <div class="works-grid">
+                <article class="work-item">
+                    <h2>Вёрстка сайта</h2>
+                    <p>Учебный проект по вёрстке веб-страницы.</p>
+                    <img src="images/work1.jpg"
+                         alt="Страница с таблицей сезонов и галереей персонажей">
+
+                    <button class="project-button"
+                            id="project-button"
+                            type="button"
+                            aria-expanded="false"
+                            aria-controls="project-details">
+                        Подробнее
+                    </button>
+
+                    <p id="project-details" hidden>
+                        В этом проекте я сверстала таблицу сезонов
+                        и разместила изображения персонажей в галерее.
+                    </p>
+                </article>
+
+                <article class="work-item">
+                    <h2>UI «Космическая анкета»</h2>
+                    <p>Разработка интерфейса формы регистрации.</p>
+                    <img src="images/work2.jpg"
+                         alt="Интерфейс формы регистрации «Космическая анкета»">
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
