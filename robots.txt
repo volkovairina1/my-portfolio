@@ -3,3 +3,5 @@ Disallow: /my-portfolio/css/
 Disallow: /my-portfolio/js/
 Disallow: /my-portfolio/images/
 Allow: /my-portfolio/
+
+Sitemap: https://volkovairina1.github.io/my-portfolio/sitemap.xml
