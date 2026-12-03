@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /my-portfolio/css/
+Disallow: /my-portfolio/js/
+Disallow: /my-portfolio/images/
+Allow: /my-portfolio/
