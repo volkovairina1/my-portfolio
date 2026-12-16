@@ -5,10 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Примеры работ Ирины Волковой — вёрстка и дизайн интерфейсов</title>
-    <meta name="description" content="Посмотрите учебные проекты Ирины Волковой по веб-дизайну и вёрстке. Сравните два примера работ — страницу с таблицей и галереей и форму регистрации «Космическая анкета».">
-
     <meta name="description" content="Посмотрите два моих учебных проекта: страницу с таблицей сезонов и галереей персонажей и форму регистрации «Космическая анкета». Для каждой работы есть изображение.">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
+    <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <style>
+        @font-face {
+            font-family: 'Inter';
+            src: url('fonts/inter.woff2') format('woff2');
+            font-weight: 400 600;
+            font-display: swap;
+        }
+    </style>
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
@@ -28,7 +34,7 @@
                 <article class="work-item">
                     <h2>Вёрстка сайта</h2>
                     <p>Учебный проект по вёрстке веб-страницы.</p>
-                    <img src="images/work1.jpg"
+                    <img src="images/work1.webp" width="1883" height="947" decoding="async"
                          alt="Страница с таблицей сезонов и галереей персонажей">
 
                     <button class="project-button"
@@ -48,7 +54,7 @@
                 <article class="work-item">
                     <h2>UI «Космическая анкета»</h2>
                     <p>Разработка интерфейса формы регистрации.</p>
-                    <img src="images/work2.jpg"
+                    <img src="images/work2.webp" width="1907" height="1033" decoding="async"
                          alt="Интерфейс формы регистрации «Космическая анкета»">
                 </article>
             </div>

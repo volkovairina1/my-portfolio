@@ -70,6 +70,7 @@ section {
 }
 
 .about-image img {
+    height: auto;
     width: 100%;
     border-radius: 20px;
     object-fit: cover;
@@ -217,3 +218,10 @@ section {
     font: inherit;
     cursor: pointer;
 }
+
+/* Длинные заголовки на узких экранах */
+.about-text, .about-image, .work-item, .skill-card { min-width: 0; }
+.about-image { width: 100%; }
+h1, h2, h3 { overflow-wrap: anywhere; }
+@media (max-width: 359px) { h1 { font-size: 34px; } }
+@media (min-width: 769px) and (max-width: 960px) { h1 { font-size: 5.7vw; } }

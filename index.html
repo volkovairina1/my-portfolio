@@ -5,11 +5,136 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Портфолио Ирины Волковой — веб-дизайн и разработка сайтов</title>
-    <meta name="description" content="Познакомьтесь с Ириной Волковой, студенткой РГУ им. А. Н. Косыгина. Посмотрите её портфолио, примеры веб-дизайна и вёрстки и узнайте, как связаться с автором.">
-
     <meta name="description" content="Я Ирина Волкова, студентка РГУ им. А. Н. Косыгина. Проектирую веб- и мобильные интерфейсы. Посмотрите мои работы и познакомьтесь с моими навыками.">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <style>
+        @font-face {
+            font-family: 'Inter';
+            src: url('fonts/inter.woff2') format('woff2');
+            font-weight: 400 600;
+            font-display: swap;
+        }
+
+        /* Стили главной страницы встроены для быстрой загрузки. */
+        /* Базовые настройки */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            color: #111111;
+            line-height: 1.5;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        /* Общие заголовки */
+        h1 {
+            font-size: 64px;
+            font-weight: 400;
+            letter-spacing: -2px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        
+        h2 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        
+        .subtitle {
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+        
+        .description {
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 30px;
+            max-width: 600px;
+        }
+        
+        section {
+            margin-bottom: 80px;
+            padding-top: 40px;
+            border-top: 1px solid #eee;
+        }
+        
+        /* --- Блок ОБО МНЕ --- */
+        .about {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+            border-top: none;
+        }
+        
+        .about-text {
+            flex: 1;
+        }
+        
+        .about-image {
+            flex: 1;
+            max-width: 400px;
+        }
+        
+        .about-image img {
+            height: auto;
+            width: 100%;
+            border-radius: 20px;
+            object-fit: cover;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .facts {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        
+        /* Адаптив под телефоны */
+        @media (max-width: 768px) {
+            h1 { font-size: 40px; }
+            .about { flex-direction: column; }
+        }
+        .site-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+        
+        .site-nav a {
+            color: inherit;
+            padding: 8px 12px;
+            border: 1px solid currentColor;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+        
+        .site-nav a:hover,
+        .site-nav a:focus-visible {
+            text-decoration: underline;
+        }
+        
+        /* Длинные заголовки на узких экранах */
+        .about-text, .about-image, .work-item, .skill-card { min-width: 0; }
+        .about-image { width: 100%; }
+        h1, h2, h3 { overflow-wrap: anywhere; }
+        @media (max-width: 359px) { h1 { font-size: 34px; } }
+        @media (min-width: 769px) and (max-width: 960px) { h1 { font-size: 5.7vw; } }
+    </style>
 </head>
 <body>
     <main class="container">
@@ -38,7 +163,10 @@
             </div>
 
             <div class="about-image">
-                <img src="images/profile.jpg" alt="Портрет Ирины Волковой">
+                <img src="images/profile.webp"
+                     srcset="images/profile-400.webp 400w, images/profile.webp 640w"
+                     sizes="(max-width: 440px) calc(100vw - 40px), 400px"
+                     width="640" height="640" fetchpriority="high" alt="Портрет Ирины Волковой">
             </div>
         </section>
     </main>
